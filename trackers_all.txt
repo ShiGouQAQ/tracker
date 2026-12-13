@@ -119,6 +119,7 @@ http://123.245.62.21:6969/announce
 http://123.245.62.37:6969/announce
 http://123.245.62.39:6969/announce
 http://123.245.62.3:6969/announce
+http://123.245.62.40:6969/announce
 http://123.245.62.41:6969/announce
 http://123.245.62.47:6969/announce
 http://123.245.62.50:6969/announce
@@ -421,6 +422,7 @@ http://189.79.13.111:6969/announce
 http://189.79.13.198:6969/announce
 http://190.22.34.84:1337/announce
 http://190.22.49.98:1337/announce
+http://190.22.53.145:1337/announce
 http://190.22.55.78:1337/announce
 http://190.22.59.205:1337/announce
 http://191.23.121.129:6969/announce
@@ -812,6 +814,7 @@ http://83.6.233.63:6969/announce
 http://83.6.234.75:6969/announce
 http://83.6.237.118:6969/announce
 http://85.121.5.80:6969/announce
+http://85.17.12.232:6969/announce
 http://85.17.19.180/announce
 http://87.110.238.140:6969/announce
 http://87.248.186.252:8080/announce
@@ -959,13 +962,6 @@ http://dht.dhtclub.com:666/announce
 http://dn42.smrsh.net:6969/announce
 http://ec2-18-191-163-220.us-east-2.compute.amazonaws.com:6969/announce
 http://echostar.ddnsfree.com:8080/announce
-http://ehtracker.org/1/announce
-http://ehtracker.org/1104308/announce
-http://ehtracker.org/1113709/announce
-http://ehtracker.org/1226599/1080494xo5eXcwFOBq/announce
-http://ehtracker.org/2496841/announce
-http://ehtracker.org/2541477/announce
-http://ehtracker.org/2566145/1159106xUfsJkT9Btg/announce
 http://elitezones.ro/announce
 http://exodus.desync.com/announce
 http://exodus.desync.com:6969/announce
@@ -2306,6 +2302,7 @@ udp://189.79.13.198:6969/announce
 udp://190.146.242.81:6969/announce
 udp://190.22.34.84:1337/announce
 udp://190.22.49.98:1337/announce
+udp://190.22.53.145:1337/announce
 udp://190.22.55.78:1337/announce
 udp://190.22.59.205:1337/announce
 udp://191.101.229.236:1337/announce
@@ -2768,6 +2765,7 @@ udp://84.54.51.78:6969/announce
 udp://85.121.148.217:2710/announce
 udp://85.121.5.80:6969/announce
 udp://85.159.231.214:1212/announce
+udp://85.17.12.232:6969/announce
 udp://85.17.19.180:80/announce
 udp://85.17.55.112:6969/announce
 udp://85.239.33.28:6969/announce
@@ -2783,6 +2781,7 @@ udp://88.99.2.212:6969/announce
 udp://89.110.76.229:6969/announce
 udp://89.117.57.95:1337/announce
 udp://89.127.235.120:6969/announce
+udp://89.149.242.167:6969/announce
 udp://89.234.156.205:451/announce
 udp://89.234.156.205:80/announce
 udp://89.36.216.8:6969/announce
