@@ -72,7 +72,6 @@ jobs:
           curl "https://www.gbsat.org/bt/tracker.txt" >> trackers_all.txt
           curl "https://newtrackon.com/api/stable?include_ipv4_only_trackers=1&include_ipv6_only_trackers=1" >> trackers_all.txt
           curl "https://dns.icoa.cn/tracker/" >> trackers_all.txt
-          curl "https://trackerstatus.live/?download=online" >> trackers_all.txt
 
       - name: Update rust
         run: cd tracker-checker && cargo update
