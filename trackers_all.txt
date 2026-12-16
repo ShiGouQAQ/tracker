@@ -3206,6 +3206,7 @@ udp://t.zerg.pw:6969/announce
 udp://t1.chfs.ch:6969/announce
 udp://t1.itrus.su:1212/announce
 udp://t1.pow7.com:6969/announce
+udp://t1.torrentstream.org:2710/announce
 udp://t2.itrus.su:1212/announce
 udp://t2.leech.ie:1337/announce
 udp://t2.pow7.com:6969/announce
@@ -3423,6 +3424,7 @@ udp://tracker.open-internet.nl:6969/announce
 udp://tracker.openbittorrent.com:6969/announce
 udp://tracker.openbittorrent.com:80/announce
 udp://tracker.openbtba.com:6969/announce
+udp://tracker.openface.co:6969/announce
 udp://tracker.opentorrent.top:6969/announce
 udp://tracker.opentrackr.com:1337/announce
 udp://tracker.opentrackr.com:6969/announce
